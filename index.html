@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7SN5YGJP14"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-7SN5YGJP14');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BCA notes</title>
+    <link rel="stylesheet" href="mystyle.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <div class="nav">
+        <a href="about.html" onclick="goAbout()">About</a>
+        <a href="index.html" onclick="goNotes()">Notes</a>
+        <a href="books.html" onclick="loadEbooks()">Ebooks</a>
+        <div class="dropdown" onclick="toggleDropdown()">
+            <a href="#">Resources</a>
+            <div class="dropdown-content" id="resourcesDropdown">
+                <a href="question_papers.html">Question Papers</a>
+                <a href="practicals.html">Practicals</a>
+
+            </div>
+        </div>
+    </div>
+    
+    
+    
+
+    <!-- Square Widget -->
+    <div class="center-container" id="widget-container">
+
+        <div class="year-widget" id="year1" onclick="loadSemesters(1)">1st year</div>
+        <div class="year-widget" id="year2" onclick="loadSemesters(2)">2nd year</div>
+        <div class="year-widget" id="year3" onclick="loadSemesters(3)">3rd year</div>
+
+
+
+        <a href="sem_1_notes.html">
+        <div id="semester1" class="semester-widget">
+            Semester 1
+        </div>
+        </a>
+
+        <a href="sem-2-subject-widget.html">
+        <div id="semester2" class="semester-widget">
+            Semester 2
+        </div>
+        </a>
+
+            <a href="sem-3-subject-widget.html">
+            <div id="semester3" class="semester-widget">
+                Semester 3
+            </div>
+            </a>
+        
+
+            <a href="sem-4-subject-widget.html">
+            <div id="semester4" class="semester-widget">
+                Semester 4
+            </div>
+            </a>
+        
+         
+        <a href="sem_1_notes.html">
+        <div id="semester5" class="semester-widget">
+            Semester 5
+        </div>
+        </a>
+
+        <a href="sem_1_notes.html">
+        <div id="semester6" class="semester-widget">
+            Semester 6
+        </div>
+        </a>
+
+    </div>
+
+
+
+
+</body>
+</html>

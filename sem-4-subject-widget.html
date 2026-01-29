@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7SN5YGJP14"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-7SN5YGJP14');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BCA notes</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="mystyle.css">
+
+
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    
+    <div class="nav">
+        <a href="about.html" onclick="goAbout()">About</a>
+        <a href="index.html" onclick="goNotes()">Notes</a>
+        <a href="books.html" onclick="loadEbooks()">Ebooks</a>
+        <div class="dropdown" onclick="toggleDropdown()">
+            <a href="#">Resources</a>
+            <div class="dropdown-content" id="resourcesDropdown">
+                <a href="question_papers.html">Question Papers</a>
+                <a href="practicals.html">Practicals</a>
+
+            </div>
+        </div>
+    </div>
+
+<!-- Square Widget -->
+<div class="center-container" id="widget-container">
+
+    <a href="fn_notes.html">
+    <div class="subject">
+        <span>Financial</span>
+        <span>&</span>
+        <span>Investement Skills</span>
+    </div>
+    </a>
+
+    <a href="SE_notes.html">
+    <div class="subject">
+        <span>Software</span>
+        <span>Engineering</span>
+    </div>
+    </a>
+
+    <a href="java_notes.html">
+    <div class="subject">
+        <span>JAVA</span>
+    </div>
+</a>
+
+<a href="CSA_notes.html">
+<div class="subject">
+        <span>C.S.A</span>
+    </div>
+    </a>
+    
+</div>
+
+
+    </div>
+</body>
+</html>

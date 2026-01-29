@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7SN5YGJP14"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-7SN5YGJP14');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BCA notes</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="mystyle.css">
+
+
+    <style>
+          @media screen and (max-width:600px)  {
+           .subject{
+            overflow-y: auto; /* This will enable vertical scrolling */
+            margin-top: 30px;
+
+           }
+        }
+
+    </style>
+
+
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    
+    <div class="nav">
+        <a href="about.html" onclick="goAbout()">About</a>
+        <a href="index.html" onclick="goNotes()">Notes</a>
+        <a href="books.html" onclick="loadEbooks()">Ebooks</a>
+        <div class="dropdown" onclick="toggleDropdown()">
+            <a href="#">Resources</a>
+            <div class="dropdown-content" id="resourcesDropdown">
+                <a href="question_papers.html">Question Papers</a>
+                <a href="practicals.html">Practicals</a>
+
+                
+            </div>
+        </div>
+    </div>
+
+<!-- Square Widget -->
+<div class="center-container" id="widget-container">
+
+    <a href="OS_notes.html">
+    <div class="subject">
+        <span>Operating</span>
+        <span>System</span>
+    </div>
+    </a>
+
+    <a href="WT_notes.html">
+    <div class="subject">
+        <span>Web</span>
+        <span>Technology</span>
+    </div>
+    </a>
+    
+    <a href="DBMS_notes.html">
+    <div class="subject">
+        <span>D.B.M.S</span>
+    </div>
+    </a>
+
+    <a href="Python_notes.html">
+    <div class="subject">
+        <span>Python</span>
+    </div>
+    </a>
+</div>
+
+    </div>
+</body>
+</html>
